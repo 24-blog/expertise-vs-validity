@@ -10,6 +10,11 @@ https://24-blog.github.io/expertise-vs-validity/
 
 非専門家と法律実務家との間で、この類の葛藤が生じる要因は、法律が応用科学・生物学の医療と異なり、もっぱら (外的照合点の乏しい解釈が部外者を拘束する) 解釈学のアプローチをとるからではなかろうか。
 
+#### 関連資料
+https://24-blog.github.io/nrfl/
+
+このファイルは、事実と解釈の違いを視覚化した過去作品である。法律は後者の領域であるから、科学的意味における「正解」が存在しない世界であり、解釈は相対的に発散せざるを得ない宿命をもつ。
+
 
 ⚠️COPYRIGHT<br>
 All non-code text authored by the repository owner is licensed under CC BY-NC-ND 4.0.
