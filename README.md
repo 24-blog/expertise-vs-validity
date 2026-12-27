@@ -1,7 +1,7 @@
 [![License](https://img.shields.io/badge/license-MIT-greeeen)](LICENSE)
 
 
-### 経緯
+### 作成経緯
 https://24-blog.github.io/expertise-vs-validity/
 
 このファイルは、ある弁護士のSNS投稿に対する反論として作成したものである。念のため当該投稿を載せておく。
