@@ -8,6 +8,8 @@ https://24-blog.github.io/expertise-vs-validity/
 
 > 投稿要約∶法的知識も法的スキルも法的素養もない素人群が、法的根拠を何ら示すことなく法律実務家 (弁護士) の見解を批判するムーブへの冷笑。
 
+非専門家と法律実務家との間で、この類の葛藤が生じる主な要因は、法律が応用科学の医療とは異なり、もっぱら (外的照合点の乏しい解釈が部外者を拘束する) 解釈学だからでは？
+
 
 ⚠️COPYRIGHT<br>
 All non-code text authored by the repository owner is licensed under CC BY-NC-ND 4.0.
