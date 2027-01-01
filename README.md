@@ -35,5 +35,11 @@ https://github.com/24-blog/aed
 > だから「AEDを使用すべきでない。」という価値判断ではなく前提批判。
 
 
+#### 関連資料④
+https://github.com/24-blog/solf
+
+このリポジトリに置いたファイルは、性被害事案において、(いわゆる) 被害者心理を法律家が持ち出すさいに起きうる論理誤謬を中名辞不周延の存在形式で可視化した過去作品である。
+
+
 ⚠️COPYRIGHT<br>
 All non-code text authored by the repository owner is licensed under CC BY-NC-ND 4.0.
